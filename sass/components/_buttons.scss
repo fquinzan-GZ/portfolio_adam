@@ -1,0 +1,29 @@
+//buttons
+
+%button_contact{
+    color:$white;
+    font-size: 16px;
+    font-family: $heading;
+    width: auto;
+    height: 40px;
+    background: none;
+    border: 0px;
+    letter-spacing: 2.29px;
+    position: relative;
+    &:hover{
+    color:$green;
+    cursor: pointer;    
+    }
+    
+    &::before{
+        content: "";
+        background: $green;
+        height: 2px;
+        position: absolute;
+        left: 0;
+        top: 40px;
+        width: 100%;
+        border-radius: inherit;
+    }
+
+}

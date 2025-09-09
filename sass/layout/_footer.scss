@@ -1,0 +1,65 @@
+.footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:30px;
+    margin-bottom: 60px;
+    margin-left: 10px;
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    background: none;
+    padding-top: 60px;
+    &::before{
+        content:"";
+        top:0;
+        left:0;
+        border: 1px solid $light_grey;
+        width: 100%;
+        justify-self: center;
+        position: absolute;
+        margin: 20px;
+    }
+    @include breakpoint(tablet){
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-left: 0;
+        padding-left: 30px;
+        padding-right: 30px;
+        padding-bottom: 20px;
+    }
+        @include breakpoint(desktop){
+        width: 90%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-left: 50px;
+        padding-left: 30px;
+        margin-right: 50px;
+        padding-bottom: 20px;
+    }
+    img{
+        width: 30%;
+    @include breakpoint(tablet){
+        background: none;
+    }        
+    }
+    img{
+        width: 20%;
+    @include breakpoint(desktop){
+        background: none;
+    }        
+    }
+    .footer_icons{
+        display: flex;
+        flex-direction: row;
+        gap: 25px;
+    @include breakpoint(tablet){
+        background: none;
+        width: 200px;        
+    }
+
+    }
+}
